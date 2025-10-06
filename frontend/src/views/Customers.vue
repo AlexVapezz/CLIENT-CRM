@@ -137,7 +137,7 @@ const deleteCustomer = async (id) => {
   }
 };
 
-// 🔍 Filtered data
+// Filtered data
 const filteredCustomers = computed(() => {
   const q = searchQuery.value.toLowerCase();
   return customers.value.filter((c) =>
@@ -145,7 +145,7 @@ const filteredCustomers = computed(() => {
   );
 });
 
-// 📄 Pagination
+// Pagination
 const totalPages = computed(() =>
   Math.ceil(filteredCustomers.value.length / rowsPerPage.value)
 );

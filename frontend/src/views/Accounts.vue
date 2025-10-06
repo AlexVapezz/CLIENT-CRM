@@ -164,7 +164,7 @@ const deleteAccount = async (id) => {
   }
 };
 
-// 🔍 Filtered + Pagination
+// Filtered + Pagination
 const filteredAccounts = computed(() => {
   const q = searchQuery.value.toLowerCase();
   return accounts.value.filter((a) =>
@@ -172,6 +172,8 @@ const filteredAccounts = computed(() => {
   );
 });
 
+
+// Pagination
 const totalPages = computed(() =>
   Math.ceil(filteredAccounts.value.length / rowsPerPage.value)
 );

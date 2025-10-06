@@ -165,7 +165,7 @@ const deleteService = async (id) => {
   }
 };
 
-// 🔍 Filtered + Pagination
+// Filtered + Pagination
 const filteredServices = computed(() => {
   const q = searchQuery.value.toLowerCase();
   return services.value.filter((s) =>
@@ -173,6 +173,8 @@ const filteredServices = computed(() => {
   );
 });
 
+
+// Pagination
 const totalPages = computed(() =>
   Math.ceil(filteredServices.value.length / rowsPerPage.value)
 );
